@@ -1,6 +1,6 @@
 {
   "versao_minima": 1,
   "validar": true,
-  "mensagem": "App validado",
-  "expira_dias": 30
+  "mensagem": "App autorizado",
+  "expira_dias": 7
 }
